@@ -1,5 +1,5 @@
-### [How to use doors](#how-to-use-doors)
-### [How to add scene transition (fade in/out) to a scene](#transition)
+##### [How to use doors](#how-to-use-doors)
+##### [How to add scene transition (fade in/out) to a scene](#transition)
 
 ## How to use doors
 
