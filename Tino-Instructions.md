@@ -1,4 +1,5 @@
 ### [How to use doors](#how-to-use-doors)
+### [How to add scene transition (fade in/out) to a scene](#transition)
 
 ## How to use doors
 
@@ -17,6 +18,6 @@
 
 >Note: remember to give each door a unique name in the scene. You can rename a door by selecting it and pressing F2 or right-clicking and selecting Rename.
 
-## How to add scene transition (fade in/out) to a scene
+## How to add scene transition (fade in/out) to a scene <a name='transition'/>
 
 1. Copy the prefab `Assets\Tino\Transition\Prefabs\Transition`into your scene. The scene should now fade-in whenever it is loaded.
