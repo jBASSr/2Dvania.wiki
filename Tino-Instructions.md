@@ -1,5 +1,6 @@
 ##### [How to use doors](#how-to-use-doors)
 ##### [How to add scene transition (fade in/out) to a scene](#transition)
+##### [How to use HUD](#hud)
 
 ## How to use doors
 
@@ -21,3 +22,9 @@
 ## How to add scene transition (fade in/out) to a scene <a name='transition'/>
 
 1. Copy the prefab `Assets\Tino\Transition\Prefabs\Transition`into your scene. The scene should now fade-in whenever it is loaded.
+
+## How to use HUD <a name='hud'/>
+
+1. Copy the prefab `Assets\Tino\HUD\Prefabs\HUD` to a scene.
+   - Shows a unit of health for each ten points of max. health
+   - Missing health will still show on the bar but the color will be dimmed.
