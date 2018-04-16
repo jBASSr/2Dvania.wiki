@@ -3,6 +3,7 @@
 ##### [How to use HUD](#hud)
 ##### [How to use Save Points](#save-points)
 ##### [How to use items](#items)
+##### [How to use Dialogue](#dialogue)
 
 ## How to use doors
 
@@ -46,3 +47,8 @@
 1. In the WorldState static object, add an element to the `SceneItemState` dictionary. This tells the game to keep track of what has happened to a certain item. If it gets picked up and you save, it won't be there next time you load the game.
    - Example: `{ new I("Tino", "HPRefill 1"), true }`
    - This specifies that the item 'HPRefill 1' in scene 'Tino should show up by default (`true`) but will disappear after it has been picked up.
+
+## How to use Dialogue <a name='dialogue'/>
+1. Copy prefab in `Assets\Tino\Dialogue\Prefabs\` into a scene.
+1. Call the static method `Dialogue.Queue(string[] lines)` from anywhere. Each line passed should appear on the screen as a single screen of text. You can cycle through the dialogue with the space key.
+> Example: `Dialogue.Queue(new string[] { "Max. Health increased by 5" });` taken from HPMaxUp.cs should show one screen of text. They press space once and the game resumes.
